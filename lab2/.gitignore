@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# C/C++ (компиляция)
+matrix_mult.exe
+matrix_mult
+*.o
+
+# Результаты экспериментов и данные
+results/
+data/
