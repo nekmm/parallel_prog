@@ -9,5 +9,5 @@ matrix_mult
 *.o
 
 # Результаты экспериментов и данные
-results/
+results/matrix_C_*.txt
 data/
