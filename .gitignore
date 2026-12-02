@@ -6,6 +6,11 @@ lab3/matrix_mult_mpi
 
 data/*.txt
 lab3/data/
+lab4/data
+lab4/results/*.txt
+lab4/results/*.csv
+
+!lab4/results/plots/
 
 results/matrix_C_*.txt
 lab3/results/matrix_C_*.txt
